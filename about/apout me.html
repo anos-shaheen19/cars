@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="aput.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">E-CARS</a>
+        <nav class="navigation">
+            <a href="../home/home1.html">home</a>
+            <a href="#services">services</a>
+            <a href="../home/home1.html #Types ">Types-of-cars </a>
+            <a href="../home/home1.html #Types1">Electric-cars</a>
+            <a href="../تواصل معنا/Connect us.html">Connect-us</a>
+            <a href="../about/apout me.html">about </a>
+            <a href="../login/login.html" id="logn">logn in</a>
+        </nav>
+        <button type="button" onclick="night(1)" class="but"><i class="fa-solid fa-moon"></i></button>
+        <button type="button" onclick="night(0)" class="but1"><i class="fa-solid fa-sun"></i></button>
+    </header>
+    <section>
+        <div class="cntenar">
+
+            <div class="info">
+                <h1>E-CARS</h1>
+                <p>We are with you throughout the entire sales process from A to Z
+                    We save you the trouble and set an appointment for you to inspect the car, whether at the agency or
+                    at the approved workshop specialized in the type of car required
+                    No amounts are received until the end of the sale process
+                    Prepare the ownership transfer transaction, insure the vehicle and provide comprehensive insurance
+                    if you request
+                    Our representative can visit you at your office or home to display the required cars if you wish and
+                    to save time
+                    All the staff are specialized and professional in the field of luxury, distinctive and special
+                    vehicles and are fully aware of the prices and market value of vehicles
+                    Transparency and providing advice to both parties
+                    For showroom and agency owners, we allocate a special section for the showroom and agency, a free
+                    service that includes advertising and a visit by a professional photographer to photograph the cars
+                    where they are located</p>
+            </div>
+        </div>
+    </section>
+    <section class="Types" id="Types">
+        <h2 class="title">Company Director</h2>
+        <div class="content">
+            <div class="Types-card" id="a1">
+                <div class="Types-img">
+                    <img src="img1/WhatsApp Image 2024-06-11 at 11.59.52 PM.jpeg" height="350px">
+
+
+                </div>
+                <div class="Types-info">
+                    <strong class="Types-title">
+                        <a href="">
+                            <h1 style="font-size: 30px;">naeef shaheen <p style="text-align: center;">(anos)</p>
+                            </h1>
+                        </a>
+                    </strong>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="Types" id="Types2">
+        <h2 class="title1">Project partners</h2>
+        <div class="content">
+            <div class="Types-card" id="a2">
+                <div class="Types-img">
+                    <img src="img1/y.jpeg" height="350px">
+                </div>
+                <div class="Types-info">
+                    <strong class="Types-title">
+                        <a href="">Youssef Nada</a>
+                    </strong>
+                </div>
+            </div>
+
+            <div class="Types-card" id="a3">
+                <div class="Types-img">
+                    <img src="img1/a1.jpeg" height="350px" width="100px">
+                </div>
+                <div class="Types-info">
+                    <strong class="Types-title">
+                        <a href="">ahmad al-shayb</a>
+                    </strong>
+                </div>
+            </div>
+
+            <div class="Types-card" id="a4">
+                <div class="Types-img">
+                    <img src="img1/foud.jpeg" height="350px" width="100px">
+                </div>
+                <div class="Types-info">
+                    <strong class="Types-title">
+                        <a href="">Fouad dababseh</a>
+                    </strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function night(ni) {
+            if (ni == 0) {
+                document.getElementById('Types').style.backgroundColor = "#000"
+                document.getElementById('Types2').style.backgroundColor = "#000"
+
+            }
+            else {
+                document.getElementById('Types').style.backgroundColor = "#fff"
+                document.getElementById('Types2').style.backgroundColor = "#fff"
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>login</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">  
+<link rel="stylesheet" href="ssss.css">
+
+</head>
+<body>
+   <div class="conteanar">
+
+   
+   <div class="div">
+   <form method="post" action="../home/home1.html" >
+      <h1 class="h1">login </h1>
+       
+      <label for="user" id="as"></label>
+      <input type="text" name="user" id="user" placeholder="Username"  >
+     
+      <br>
+      <label for="pass" id="asa" ></label>
+      <input type="password" name="pass" id="pass"  max="8" placeholder="password" >
+      <br>
+      <input type="checkbox" id="chec"  > 
+      <label for="chec" id="chec" >Password reminder: <a href="#" id="a1">Forgot your password? </a></label>
+      <br>
+      <input type="submit" value="login" class="log">
+      <button class="sign_up"  type="button" >sign up</button> 
+      <h1 class="sign"><a href="sign up.html" id="a">Create a new account?</a></h1>
+           
+      <h2>OR </h2>
+      
+      <div class="icon">
+         <a href="https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fwww.google.jo%2F%3Fhl%3Dar&ec=GAlAmgQ&hl=ar&flowName=GlifWebSignIn&flowEntry=AddSession&dsh=S-1862048642%3A1718478505217969&ddm=0" class="google"><i class="fa-brands fa-google"></i></a>
+         <a href="https://www.facebook.com/?locale=ar_AR" class="facebook" ><i class="fa-brands fa-facebook"></i></a>
+         <a href="https://github.com/login" class="github" > <i class="fa-brands fa-github"></i></a>
+         </div>
+   </form>
+   </div>
+   <div class="div cont">
+      <form method="post" action="../home/home1.html" >
+         <h1 class="h1">Sign Up </h1>
+          
+         <label for="user" id="as"></label>
+         <input type="text" name="user" id="user" placeholder="Username" readonly >
+        
+         <br>
+         <label for="pass" id="asa" ></label>
+         <input type="password" name="pass" id="pass"  max="8" placeholder="password" required >
+         <br>
+         <input type="checkbox" id="chec"  > 
+         <label for="chec" id="chec" >Password reminder: <a href="#" id="a1">Forgot your password? </a></label>
+         <br>
+         <input type="button" value="login" class="signin">
+         <button class="signin"  type="button" >sign in</button> 
+         <h1 class="sign"><a href="sign up.html" id="a">Create a new account?</a></h1>
+              
+         <h2>OR </h2>
+         
+         
+      </form>
+   </div>
+
+   </div>
+   <script src="java.js"></script>
+
+</body>
+</html>

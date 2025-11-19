@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>sign up</title>
+<link rel="stylesheet" href="style4.css">
+</head>
+<body class="asd">
+   <div>
+      
+   <form method="post" action="login.html" >
+      <p id="message" ></p>
+      <h1>sign up</h1>
+      <div class="box-input1">
+     <label for="fname"></label>
+     <input type="text" id="fname" name="fname" placeholder="First Name"  required>
+     <label for="lname"></label>
+     <input type="text" id="lname" name="lname" placeholder="Last Name"  required>
+     </div>
+     <div class="box-input">
+     <label for="email"></label>
+     <input type="text" name="email" id="email" placeholder="Email"  required>
+     <select name="gmail" id="gmail">
+      <option value="@icloud.com">@icloud.com</option>
+      <option value="@gmail.com">@gmail.com</option>
+      <option value="@yahoo.com">@yahoo.com</option>
+     </select>
+   </div>
+   <div class="box-input">
+      <label for="tel"></label>
+      <input type="tel" name="tel" id="tel" placeholder="phone number" >
+   </div>
+     <div class="box-input">
+      <label for="pass"></label>
+     <input type="password" name="pass" id="pass" placeholder="Password"  required>
+     <br>
+   </div>
+   <div class="box-input">
+     <label for="pass"></label> 
+     <input type="password" name="pass" id="passw" placeholder="Reset Password" required>
+     </div>
+     <div class="box-input2">
+      <label for="Gender" id="label">Gender:</label>
+      <input type="radio" name="Gender" id="input">
+      <label for="male" class="label2">male</label>
+      <input type="radio" name="Gender" id="input1" >
+      <label for="" class="label2">feminine</label>
+      
+     </div>
+    
+      <input type="date" name="" id="date">
+      <select name="" id="select">
+         <option value="Palestinian">Palestinian</option>
+         <option value="Jordanian">Jordanian</option>
+         <option value="Saudi">Saudi</option>
+      </select>
+   <br>
+     <input type="checkbox" name="chec" id="chec" required>
+     <label for="chec" id="app"> Policy approved</label> 
+     <br>
+   
+    
+     <button id="sign" onclick="password()" >sign in</button>
+     <p>Already a mamber? <a href="login.html">Login</a></p>
+   </form>
+   </div>
+   <script>
+      function password() {
+         
+      
+      let password = document.getElementById("pass").value;
+      let resetpassword = document.getElementById("passw").value;
+      console.log(password  , resetpassword);
+      let message = document.getElementById("message");
+      if (password.length != 0) {
+         if (password == resetpassword) {
+            message.textContent = "password match";
+            message.style.backgroundColor = "green"
+            
+         }
+         else{
+            message.textContent = "password don't match";
+            message.style.backgroundColor = "red"
+            alert ("password don't match");
+            message.textContent ="";
+         }
+         
+         
+      }
+      else{
+         alert ("password con't be enmyt!");
+         message.textContent ="";
+
+      }
+   }
+   </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+header {
+    background: linear-gradient(to left, #57ffe9d7, #000);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    padding: 10px 50px;
+}
+
+.logo {
+    text-decoration: none;
+    color: #57ffe981;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.but1 {
+    position: absolute;
+    left: 23%;
+    padding: 4px;
+    border-radius: 50%;
+    border: none;
+    padding: 10px;
+    transition: .5s;
+}
+
+.but1:hover {
+    background-color: #000;
+    color: #fff;
+    box-shadow: 0 0 20px #57ffe9a8;
+}
+
+.but {
+    position: absolute;
+    left: 20%;
+    padding: 4px;
+    border-radius: 50%;
+    border: none;
+    padding: 10px;
+    transition: .5s;
+}
+
+.but:hover {
+    background-color: #000;
+    color: #fff;
+    box-shadow: 0 0 20px #57ffe9a8;
+}
+
+.navigation a {
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding-left: 40px;
+    transition: .5s;
+
+}
+
+.navigation a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+#logn {
+    border: 1px solid transparent;
+    border-radius: 30px;
+    padding: 4px;
+    margin-left: 20px;
+}
+
+#logn:hover {
+    text-decoration: none;
+    color: #000;
+    background: #fff;
+}
+
+.info {
+    color: #fff;
+    padding: 250px;
+
+}
+
+.info h1 {
+
+    text-align: center;
+    font-size: 50px;
+    text-shadow: 0 0 19px #57ffe981;
+    padding-bottom: 90px;
+}
+
+.info p {
+    font-size: 20px;
+    text-shadow: 0 0 15px #57ffe981;
+    letter-spacing: 3px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+.cntenar {
+    background: url(img/68754803-silhouette-de-voiture-de-sport-verte-avec-réflexion-sur-fond-noir-illustration-vectorielle.jpg) no-repeat center;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+
+}
+
+.title {
+    position: relative;
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    color: #000;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.title1 {
+
+    display: flex;
+    justify-content: center;
+    color: #000;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.Types {
+    background: linear-gradient(to left, #57ffe9a8, #000);
+}
+
+.Types .content {
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+
+.Types-card {
+    background-color: #fff;
+    border: 2px solid #000;
+    box-shadow: 0 0 19px #000;
+    min-height: 14em;
+    width: 19em;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 20px;
+    transition: .7s;
+}
+
+.Types-card:hover {
+    transform: scale(1.1);
+}
+
+
+.Types-img img {
+    width: 100%;
+}
+
+.Types-card:hover .Types-img {
+    opacity: .9;
+}
+
+.Types-info {
+    padding: 1em;
+}
+
+.Types-title a {
+    color: #000;
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.Types-title a:hover {
+    text-decoration: underline;
+}

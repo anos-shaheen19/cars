@@ -1,0 +1,212 @@
+body{
+    background: url(img/logo.jpg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: arial;
+    
+}
+div{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+   
+   
+}
+form{
+    background-color: transparent;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    margin-top: 50px;
+    font-size: 30px;
+    color: #fff;
+    padding: 10px;
+    width: 500px;
+    height: 590px;
+}
+a{
+    margin-right: 30px;
+    padding: 4px;
+    border-radius: 40px;
+    background-color: transparent;
+    border: 2px solid transparent;
+    color: #fff;
+    transition: 1s;
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+}
+p{
+    font-size: 15px;
+    text-align: left;
+    margin-left: 20px;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+
+
+}
+.box-input1 input{
+    font-size: 20px;
+    width: 40%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+}
+
+.box-input input{
+    font-size: 20px;
+    width: 90%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+}
+.box-input select{
+    font-size: 20px;
+    width: 42%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+}
+
+.box-input option{
+    
+    text-align: left;
+    font-size: 20px;
+    width: 20px;
+    margin-left: 10px;
+    color: #ccc;
+    background: #000;
+}
+#email:focus{
+    border-bottom: 2px solid red;
+}
+input:focus{
+    border-bottom: 2px solid red;
+}
+
+#email{
+    font-size: 20px;
+    width: 40%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+}
+#label {
+    position: relative;
+    right: 15%;
+    margin: 10px;
+    font-size: 19px;
+}
+#input {
+    position: relative;
+    right: 14%;
+    margin: 10px;
+    font-size: 19px;
+}
+#input1{
+    position: relative;
+    right: 14%;
+    margin: 10px;
+    font-size: 19px; 
+}
+.label2{
+    position: relative;
+    right: 15%;
+    margin: 10px;
+    font-size: 19px;
+}
+#chec{
+    margin: 10px;
+    font-size: 19px;
+}
+#date{
+     margin-left: 3%;
+    width: 30%;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+}
+#date:focus{
+    border-bottom: 2px solid red;
+}
+select:focus,
+#select:focus{
+    border-bottom: 2px solid red;
+}
+#select{
+   
+    width: 30%;
+    font-size: 20px;
+    width: 30%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px;
+    color: #fff;
+    
+}
+option{
+    background: #000;
+}
+#sign{
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+	margin-left: 20px;
+	text-align: center;
+	font-size: 15px;
+	width: 90%;
+   border: 2px solid #Fff;
+    
+	background-color: transparent;
+	color: #fff;
+	font-weight: 800;
+	border-radius: 20px;
+    transition: 2s;
+}
+#sign:hover{
+	background-color: #FFF;
+	color: #000;
+}
+label , input{
+	margin: 0px;
+}
+
+#app{
+    font-size: 15px;
+}
+#message{
+    text-align: center;
+     position: relative;
+     left: 5%;
+     font-size: 20px;
+     margin: 0 0 0 0;
+     border-radius: 20px;
+     width: 90%;
+}

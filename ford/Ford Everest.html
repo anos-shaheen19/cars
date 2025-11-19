@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style 0.2.css">
+</head>
+<body>
+   
+<div class="small-container single">
+    <div class="row">
+        <div class="col-2">
+            <img src="img\Ford Everest 1.png"  width="100%" id="ProductImg">
+            <div class="small-img-row">
+                <div class="small-img-col">
+                    <img src="img\Ford Everest 1.png" width="100%" class="small-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="img\Ford Everest 2.png" width="100%" class="small-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="img\Ford Everest 3.png" width="100%" class="small-img">
+                </div>
+            </div>
+        </div>
+        <div class="col-2">
+            <h1>Ford Everest</h1>
+            <h1>$27,000</h1>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+            <a href="" class="btn">buy</a>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<script>
+    var MenuItems = document.getElementById("MenuItems")
+    MenuItems.style.maxHeight = "0px"
+    function menutoggle(){
+        if(MenuItems.style.maxHeight == "0px"){
+            MenuItems.style.maxHeight = "200px"
+        }
+        else{
+            MenuItems.style.maxHeight = "0px"
+        }
+    }
+
+</script>
+
+<script>
+    var ProductImg = document.getElementById("ProductImg");
+      var SmallImg = document.getElementsByClassName("small-img");
+   
+      SmallImg[0].onclick = function(){
+       ProductImg.src = SmallImg[0].src;
+      }
+      SmallImg[1].onclick = function(){
+       ProductImg.src = SmallImg[1].src;
+      }
+      SmallImg[2].onclick = function(){
+       ProductImg.src = SmallImg[2].src;
+      }
+      SmallImg[3].onclick = function(){
+       ProductImg.src = SmallImg[3].src;
+      }
+   </script>
+</body>
+</html>
